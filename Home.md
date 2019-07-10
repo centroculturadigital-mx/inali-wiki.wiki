@@ -1,1 +1,1 @@
-- [ Arquitectura de Informacion ]( Arquitectura de Informacion )
+- [Arquitectura de Información](Arquitectura de Información)
