@@ -1,5 +1,3 @@
-# Lengua
-
 - familia a la pertenece
 - categorias_linguisticas (tonal/no tonal, etc)
 - datos_estadisticos
