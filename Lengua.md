@@ -1,0 +1,29 @@
+# Lengua
+
+- familia a la pertenece
+- categorias_linguisticas (tonal/no tonal, etc)
+- datos_estadisticos
+    - cantidad hablantes
+    - 
+- bandera
+- imagen_destacada
+- nombre originario
+- nombre castellanizado
+- riesgo de desaparición
+- número de hablantes
+- variantes
+- variantes relacionados
+- comunidades (lista de lugares donde se habla)
+- alfabeto
+- grabaciones
+- textos
+- agentes (personas u organizaciones)
+    - tweets
+- textiles
+    - Descripción
+    - Imágenes
+- obras artísticas
+    - música
+    - poesía
+    - gráfica
+    - etc 
