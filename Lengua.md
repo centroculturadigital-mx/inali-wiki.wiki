@@ -2,9 +2,7 @@
 - categorias_linguisticas (tonal/no tonal, etc)
 - datos_estadisticos
     - cantidad hablantes
-    - 
-- bandera
-- imagen_destacada
+
 - nombre originario
 - nombre castellanizado
 - riesgo de desaparición
@@ -22,6 +20,5 @@
     - Imágenes
 - obras artísticas
     - música
-    - poesía
-    - gráfica
+    - poesía/literatura
     - etc 
