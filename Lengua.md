@@ -12,7 +12,6 @@
 - comunidades (lista de lugares donde se habla)
 - alfabeto
 - grabaciones
-- textos
 - agentes (personas u organizaciones)
     - tweets
 - textiles
