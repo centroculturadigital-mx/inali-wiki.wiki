@@ -5,7 +5,7 @@
 
 - nombre originario
 - nombre castellanizado
-- riesgo de desaparición
+- riesgo de desaparición (hay 2 niveles)
 - número de hablantes
 - variantes
 - variantes relacionados
