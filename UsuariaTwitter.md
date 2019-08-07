@@ -1,0 +1,4 @@
+- título
+- archivo
+- créditos
+- fecha de registro
