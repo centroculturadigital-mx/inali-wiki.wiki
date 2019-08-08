@@ -1,0 +1,3 @@
+- nombre
+- descripción
+- lenguas
