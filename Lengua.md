@@ -1,24 +1,22 @@
-- familia a la pertenece
+- coordenadas
+  - latitud
+  - longitud
+- familia 
 - categorias_linguisticas (tonal/no tonal, etc)
 - datos_estadisticos
     - cantidad hablantes
-
+    - riesgo desaparición
+    - distribución demográfica
 - nombre originario
 - nombre castellanizado
-- riesgo de desaparición (hay 2 niveles)
-- número de hablantes
 - variantes
-- variantes relacionados
 - comunidades (lista de lugares donde se habla)
 - alfabeto
 - grabaciones
-- agentes (personas u organizaciones)
-    - tweets
+- fotografías
+- cuentas twitter
+- twets
 - textiles
     - Descripción
     - Imágenes
-- obras artísticas
-    - música
-    - poesía/literatura
-    - etc 
 - norma de escritura (URL)
