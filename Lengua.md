@@ -15,7 +15,7 @@
 - grabaciones
 - fotografías
 - cuentas twitter
-- twets
+- tweets
 - textiles
     - Descripción
     - Imágenes
