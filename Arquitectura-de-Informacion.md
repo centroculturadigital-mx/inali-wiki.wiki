@@ -3,3 +3,6 @@
 - [Grabación](Grabación)
 - [Textil](Textil)
 - [Usuaria](Usuaria)
+  - [Administradora](Administradora)
+  - [Traductora](Traductora)
+  - [Editora](Editora)
