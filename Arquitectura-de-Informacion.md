@@ -6,3 +6,4 @@
   - [Administradora](Administradora)
   - [Traductora](Traductora)
   - [Editora](Editora)
+- [Traducción](Traducción)
