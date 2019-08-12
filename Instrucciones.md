@@ -1,4 +1,11 @@
-- Botón cerrar
+Las instrucciones se pueden desplegar de un modo no intrusivo:
+
+Para abrirlas, es necesario confirmar
+
+Usuarios no deberían poder interactuar con la pantalla mientras se ven las instrucciones, más que para cerrarlas.
+
+
+- Botón cerrar. (Requiere que pase un tiempo de espera antes de activarse)
 - Reloj para autocerrar.
 - Leve retroalimentación al tocar: "Espera"
 
