@@ -5,8 +5,10 @@ Para abrirlas, es necesario confirmar
 Usuarios no deberían poder interactuar con la pantalla mientras se ven las instrucciones, más que para cerrarlas.
 
 
-- Botón cerrar. (Requiere que pase un tiempo de espera antes de activarse)
+- Botón cerrar.
+  - (Requiere que pase un tiempo de espera antes de activarse)
 - Reloj para autocerrar.
+  - (La ventana se cierra automáticamente despueś de un tiempo moderado y suficiente)
 - Leve retroalimentación al tocar: "Espera"
 
 
