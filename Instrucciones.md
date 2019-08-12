@@ -1,0 +1,3 @@
+- Botón cerrar
+- Reloj para autocerrar.
+- Leve retroalimentación al tocar: "Espera"
