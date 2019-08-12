@@ -8,3 +8,11 @@
   - [Traductora](Traductora)
   - [Editora](Editora)
 - [Traducción](Traducción)
+
+
+
+
+# Secciones
+
+- Inicio
+- [Instrucciones](Instrucciones)
