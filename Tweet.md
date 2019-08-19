@@ -1,0 +1,7 @@
+- account
+- twitter_id
+- content
+- tweet_date
+- twitter_cuenta
+- twitter_hashtags
+- retweet_info - (? -- confirmar)
