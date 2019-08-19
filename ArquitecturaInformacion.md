@@ -5,6 +5,7 @@
 - [TwitterHashtag](TwitterHashtag)
 - [Audio](Audio)
 - [Fotografía](Fotografía)
+- [TextoCreativo](TextoCreativo)
 - [Categoría](Categoría) *(p.ej: Textil)*
 - [Usuaria](Usuaria)
   - [Administradora](Administradora)
