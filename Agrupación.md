@@ -1,2 +1,3 @@
 - nombre
+- descripción
 - lenguas
