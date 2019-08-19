@@ -1,22 +1,22 @@
-- coordenadas
-  - latitud
-  - longitud
-- familia 
-- categorias_linguisticas (tonal/no tonal, etc)
-- datos_estadisticos
-    - cantidad hablantes
-    - riesgo desaparición
-    - distribución demográfica
 - nombre originario
 - nombre castellanizado
 - variantes
 - comunidades (lista de lugares donde se habla)
 - alfabeto
-- grabaciones
+- coordenadas
+  - latitud
+  - longitud
+- familia
+- agrupacion 
+- categorias_linguisticas (tonal/no tonal, etc)
+- riesgo desaparición
+- datos_estadisticos
+    - cantidad hablantes
+    - distribución demográfica
+- audios
 - fotografías
-- cuentas twitter
-- tweets
 - textiles
-    - Descripción
-    - Imágenes
+- twitter_cuentas
+- twitter_hashtags
+- tweets
 - norma de escritura (URL)
