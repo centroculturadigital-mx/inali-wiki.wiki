@@ -3,3 +3,4 @@
 - lengua
 - creditos_creadores
 - creditos_permisos
+- pie de foto
