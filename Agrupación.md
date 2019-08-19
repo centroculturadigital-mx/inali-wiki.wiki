@@ -1,3 +1,4 @@
 - nombre
 - descripción
 - lenguas
+- riesgo_desaparicion
