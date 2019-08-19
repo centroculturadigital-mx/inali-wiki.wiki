@@ -1,2 +1,2 @@
-- [Arquitectura de Información](Arquitectura de Información)
+- [ArquitecturaInformacion](ArquitecturaInformacion)
 - [Tecnología](Tecnología)
