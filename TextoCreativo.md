@@ -1,0 +1,5 @@
+- nombre
+- archivo
+- lengua
+- creditos_creadores
+- creditos_permisos
