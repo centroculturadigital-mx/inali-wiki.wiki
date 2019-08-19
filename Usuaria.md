@@ -1,0 +1,8 @@
+- nombre_usuaria
+- nombres
+- apellidos
+- email
+- fecha_nacimiento
+- password
+- passport_id ?
+- contenidos
