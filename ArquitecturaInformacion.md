@@ -1,5 +1,4 @@
-- Etnia?
-
+- [Etnia](Etnia)
 - [Familia](Familia)
 - [Agrupación](Agrupación)
 - [Lengua](Lengua)
