@@ -1,10 +1,11 @@
 - [Familia](Familia)
+- [Agrupación](Agrupación)
 - [Lengua](Lengua)
 - [TwitterCuenta](TwitterCuenta)
 - [TwitterHashtag](TwitterHashtag)
 - [Audio](Audio)
 - [Fotografía](Fotografía)
-- [Textil](Textil)
+- [Categoría](Categoría) *(p.ej: Textil)*
 - [Usuaria](Usuaria)
   - [Administradora](Administradora)
   - [Traductora](Traductora)
@@ -13,8 +14,14 @@
 
 
 
-
-# Secciones
+# Versión Web
+## Secciones
 
 - Inicio
+- Familia
+- Agrupación
+- Lengua
+- Participación
+- El proyecto
+- Traducciones
 - [Instrucciones](Instrucciones)
