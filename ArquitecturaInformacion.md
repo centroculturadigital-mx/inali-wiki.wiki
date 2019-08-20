@@ -1,7 +1,7 @@
 - [Etnia](Etnia)
 - [Familia](Familia)
 - [Lengua](Lengua)
-- [Agrupación lingüística](Agrupación lingüística)
+- [Agrupación](Agrupación)
 - [Variante](Variante)
 - [TwitterActivación](TwitterActivación)
 - [TwitterCuenta](TwitterCuenta)
