@@ -1,4 +1,2 @@
-- nombre
-- descripción
+Extiende [Lengua](Lengua)
 - agrupaciones
-  - lenguas
