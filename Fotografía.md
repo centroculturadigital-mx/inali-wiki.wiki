@@ -1,6 +1,8 @@
 - nombre
 - archivo
 - lengua
-- creditos_creadores
-- creditos_permisos
+- derechos
+- coleccion
+- creditos
+
 - pie de foto
