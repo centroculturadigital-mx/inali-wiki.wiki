@@ -1,4 +1,1 @@
-- nombre
-- descripción
 - variantes
-- riesgo_desaparicion
