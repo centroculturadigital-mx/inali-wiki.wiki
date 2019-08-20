@@ -1,5 +1,6 @@
 - nombre originario
 - nombre castellanizado
+- otros nombres
 - variantes
 - comunidades (lista de lugares donde se habla)
 - alfabeto
@@ -7,7 +8,6 @@
   - latitud
   - longitud
 - familia
-- agrupacion 
 - categorias_linguisticas (tonal/no tonal, etc)
 - riesgo desaparición
 - datos_estadisticos
