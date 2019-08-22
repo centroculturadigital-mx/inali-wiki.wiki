@@ -3,7 +3,7 @@
 - [inali-backend](https://github.com/centroculturadigital-mx/inali-backend/)
 - [inali-frontend](https://github.com/centroculturadigital-mx/inali-frontend)
 - [inali-cms](https://github.com/centroculturadigital-mx/inali-cms)
-- [inali-tests](https://github.com/ccd-adc-dev/test.touch/) [ver en línea](http://138.68.209.123:8080/interact.test/)
+- [inali-tests](https://github.com/ccd-adc-dev/test.touch/) ver en línea [en este enlace](http://138.68.209.123:8080/interact.test/)
 
 # Contenedores
 
