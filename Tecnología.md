@@ -49,3 +49,15 @@
 - mongoose
 - mongoose-data-seed
 
+## Integración continua
+
+- Repositorio de código central
+- Automatizar el __build__ 
+- Correr tests unitarias durante el __build__ 
+- Commits diarios
+- Cada commit debe de hacer correctamente el  __build__
+- El __build__ corre rápidamente 
+- Pruebas en servidor de __montaje__ con datos de __producción__
+- La app se actualiza fácilmente cuando se sube una nueva versión
+- Las actualizaciones son visibles para todas
+- Automatización del despliegue (__deploy__)
