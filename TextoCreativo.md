@@ -2,5 +2,5 @@
 - texto_original
 - traduccion
 - lengua
-- creditos_creadores
+- creditos_autoria
 - creditos_permisos
