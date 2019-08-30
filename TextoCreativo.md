@@ -1,5 +1,6 @@
 - nombre
-- archivo
+- texto_original
+- traduccion
 - lengua
 - creditos_creadores
 - creditos_permisos
