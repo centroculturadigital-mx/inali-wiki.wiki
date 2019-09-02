@@ -2,6 +2,7 @@
 - nombre castellanizado
 - otros nombres
 - variantes
+- transcripcionFonetica
 - comunidades (lista de lugares donde se habla)
 - alfabeto
 - coordenadas
