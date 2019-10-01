@@ -3,6 +3,6 @@
 - lengua
 - derechos
 - coleccion
-- creditos
-
 - pie de foto
+- creditos
+- propiedad
