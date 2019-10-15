@@ -1,2 +1,4 @@
 - Extiende [Lengua](Lengua
-- agrupaciónId
+- familia_id
+- agrupacion_id
+- coordenadas

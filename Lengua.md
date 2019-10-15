@@ -1,23 +1,22 @@
-- nombre originario
-- nombre castellanizado
-- otros nombres
-- variantes
-- transcripcionFonetica
-- comunidades (lista de lugares donde se habla)
-- alfabeto
-- coordenadas
-  - latitud
-  - longitud
-- familia
-- categorias_linguisticas (tonal/no tonal, etc)
-- riesgo desaparición
-- datos_estadisticos
-    - cantidad hablantes
-    - distribución demográfica
-- audios
-- fotografías
-- textiles
-- twitter_cuentas
-- twitter_hashtags
-- tweets
-- norma de escritura (URL)
+- **id** - ID interno de equipo
+- **nombre_originario**: nombre originario
+- **nombre_castellanizado**: nombre castellanizado
+- **otros_nombres**: otros nombres
+
+- **transcripcion_fonetica**: transcripcion fonetica
+
+- **comunidades**: comunidades (lista de lugares donde se habla)
+
+
+- **geojson**
+- **path**
+
+
+- **riesgo_desaparicion**: riesgo desaparición
+- **numero_hablantes**
+
+- **audios**: audios
+- **fotografias**: fotografías
+- **textiles**: textiles
+
+- **norma_de_escritura**: norma de escritura (URL)

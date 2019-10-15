@@ -1,3 +1,3 @@
 Extiende [Lengua](Lengua)
-- familiaId
+- familia_id
 - variantes
